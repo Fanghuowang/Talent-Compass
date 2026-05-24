@@ -1,0 +1,83 @@
+{
+    "roles": [
+        {
+            "title": "Data Analyst",
+            "skills": [
+                "SQL",
+                "Excel",
+                "Tableau",
+                "Python",
+                "Statistics"
+            ]
+        },
+        {
+            "title": "Frontend Developer",
+            "skills": [
+                "JavaScript",
+                "React",
+                "HTML",
+                "CSS",
+                "Vue"
+            ]
+        },
+        {
+            "title": "Backend Developer",
+            "skills": [
+                "Python",
+                "Node.js",
+                "Java",
+                "SQL",
+                "APIs"
+            ]
+        },
+        {
+            "title": "DevOps Engineer",
+            "skills": [
+                "Docker",
+                "Kubernetes",
+                "CI/CD",
+                "AWS",
+                "Linux"
+            ]
+        },
+        {
+            "title": "Product Manager",
+            "skills": [
+                "Agile",
+                "Roadmapping",
+                "User Stories",
+                "Analytics",
+                "Communication"
+            ]
+        },
+        {
+            "title": "UX Designer",
+            "skills": [
+                "Figma",
+                "User Research",
+                "Wireframing",
+                "Prototyping",
+                "Usability Testing"
+            ]
+        },
+        {
+            "title": "Machine Learning Engineer",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "MLOps",
+                "Statistics"
+            ]
+        },
+        {
+            "title": "Sales Engineer",
+            "skills": [
+                "CRM",
+                "Technical Presentations",
+                "Solution Architecture",
+                "Negotiation"
+            ]
+        }
+    ]
+}
